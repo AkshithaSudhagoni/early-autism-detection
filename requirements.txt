@@ -1,0 +1,9 @@
+flask
+flask-bcrypt
+flask-login
+opencv-python
+mediapipe
+pandas
+numpy
+scikit-learn
+joblib
